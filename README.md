@@ -28,7 +28,7 @@
 
 - 📱 专注 **Android 原生开发**（Kotlin / Jetpack Compose / Material Design 3）与移动端交互动效打磨
 - 🤖 探索 **AI-Native 工具与编程 Agent 协作工作流**，把模糊想法转化为清晰的需求规划与可落地工程资料
-- 🧩 具备全栈开发实践经验：**TypeScript / Node.js / Prisma / MySQL / Vue / Python**
+- 🧩 具备全栈开发实践经验：**TypeScript / Node.js / Prisma / MySQL / Vue / Python/java/**
 - 🚀 近期代表开源项目：[**灵构 LingGou**](https://github.com/chengyexi123/LingGou) — 用一部 Android 手机，把灵感整理成能直接交给编程 Agent 的项目规划书与开发包
 
 ---
