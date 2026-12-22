@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="346" height="214" viewBox="0 0 346 214" fill="none">
+  <rect width="346" height="214" rx="16" fill="#F6F8FA"/>
+  <rect x="0.5" y="0.5" width="345" height="213" rx="15.5" stroke="#D0D7DE"/>
+
+  <text x="24" y="38" fill="#59636E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4">TECH STACK</text>
+  <line x1="24" y1="52" x2="322" y2="52" stroke="#D8DEE4"/>
+
+  <!-- Row 1: Mobile -->
+  <text x="24" y="81" fill="#59636E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Mobile</text>
+  <g transform="translate(86, 65)">
+    <rect width="62" height="24" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="11" cy="12" r="3" fill="#7C3AED"/>
+    <text x="20" y="16" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Kotlin</text>
+
+    <rect x="68" width="80" height="24" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="79" cy="12" r="3" fill="#1A7F37"/>
+    <text x="88" y="16" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Compose</text>
+
+    <rect x="154" width="54" height="24" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="165" cy="12" r="3" fill="#D97706"/>
+    <text x="174" y="16" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Java</text>
+  </g>
+
+  <!-- Row 2: Web -->
+  <text x="24" y="117" fill="#59636E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Web</text>
+  <g transform="translate(86, 101)">
+    <rect width="88" height="24" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="11" cy="12" r="3" fill="#0969DA"/>
+    <text x="20" y="16" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">TypeScript</text>
+
+    <rect x="94" width="70" height="24" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="105" cy="12" r="3" fill="#1A7F37"/>
+    <text x="114" y="16" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Node.js</text>
+
+    <rect x="170" width="50" height="24" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="181" cy="12" r="3" fill="#0D9488"/>
+    <text x="190" y="16" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Vue</text>
+  </g>
+
+  <!-- Row 3: Data -->
+  <text x="24" y="153" fill="#59636E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Data</text>
+  <g transform="translate(86, 137)">
+    <rect width="66" height="24" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="11" cy="12" r="3" fill="#4F46E5"/>
+    <text x="20" y="16" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Prisma</text>
+
+    <rect x="72" width="66" height="24" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="83" cy="12" r="3" fill="#0284C7"/>
+    <text x="92" y="16" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">MySQL</text>
+
+    <rect x="144" width="64" height="24" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="155" cy="12" r="3" fill="#2563EB"/>
+    <text x="164" y="16" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">SQLite</text>
+  </g>
+
+  <!-- Row 4: More -->
+  <text x="24" y="189" fill="#59636E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">More</text>
+  <g transform="translate(86, 173)">
+    <rect width="68" height="24" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="11" cy="12" r="3" fill="#B45309"/>
+    <text x="20" y="16" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Python</text>
+
+    <rect x="74" width="60" height="24" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="85" cy="12" r="3" fill="#6E7781"/>
+    <text x="94" y="16" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Room</text>
+
+    <rect x="140" width="46" height="24" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="151" cy="12" r="3" fill="#CF222E"/>
+    <text x="160" y="16" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Git</text>
+  </g>
+</svg>

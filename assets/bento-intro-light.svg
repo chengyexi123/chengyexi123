@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="214" viewBox="0 0 540 214" fill="none">
+  <defs>
+    <radialGradient id="glowL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(490 190) rotate(-135) scale(240 160)">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clipIntroL"><rect width="540" height="214" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#clipIntroL)">
+    <rect width="540" height="214" rx="16" fill="#F6F8FA"/>
+    <rect width="540" height="214" rx="16" fill="url(#glowL)"/>
+    <circle cx="496" cy="182" r="56" stroke="#D0D7DE" stroke-opacity="0.8" stroke-width="1"/>
+    <circle cx="496" cy="182" r="90" stroke="#D0D7DE" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="539" height="213" rx="15.5" stroke="#D0D7DE"/>
+
+    <text x="28" y="38" fill="#59636E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4">HELLO · PROFILE</text>
+    <circle cx="468" cy="34" r="3.5" fill="#1A7F37">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="478" y="38" fill="#59636E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Active</text>
+
+    <text x="28" y="84" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4">ChengYeXi</text>
+    <text x="28" y="116" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14.5">写 Android 与 Web 全栈，喜欢把零散想法做成顺手的小工具。</text>
+    <text x="28" y="140" fill="#59636E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Mobile craft · Full-stack web · Practical AI workflows</text>
+
+    <g transform="translate(28, 162)">
+      <rect width="74" height="26" rx="13" fill="#FFFFFF" stroke="#D0D7DE"/>
+      <text x="37" y="17" text-anchor="middle" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">Android</text>
+
+      <rect x="82" width="114" height="26" rx="13" fill="#FFFFFF" stroke="#D0D7DE"/>
+      <text x="139" y="17" text-anchor="middle" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">Web Full-Stack</text>
+
+      <rect x="204" width="102" height="26" rx="13" fill="#FFFFFF" stroke="#D0D7DE"/>
+      <text x="255" y="17" text-anchor="middle" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">AI Workflows</text>
+    </g>
+  </g>
+</svg>

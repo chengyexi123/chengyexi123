@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" fill="none">
+  <rect width="900" height="56" rx="14" fill="#F6F8FA"/>
+  <rect x="0.5" y="0.5" width="899" height="55" rx="13.5" stroke="#D0D7DE"/>
+
+  <text x="26" y="32.5" fill="#59636E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">CONTACT</text>
+  <line x1="104" y1="18" x2="104" y2="38" stroke="#D0D7DE"/>
+  <text x="122" y="32.5" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">欢迎交流 Android、Web 全栈与 AI 工具开发</text>
+  <text x="874" y="32.5" text-anchor="end" fill="#1F2328" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">chengyexi50167@outlook.com  ↗</text>
+</svg>
