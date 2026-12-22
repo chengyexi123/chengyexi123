@@ -17,15 +17,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-linggou-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/bento-linggou-light.svg" />
-      <img alt="LingGou 灵构" src="./assets/bento-linggou-light.svg" width="48.9%" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/Mingrui-Ai/linuxdo-android">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-linuxdo-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/bento-linuxdo-light.svg" />
-      <img alt="Mingrui-Ai/linuxdo-android" src="./assets/bento-linuxdo-light.svg" width="48.9%" />
+      <img alt="LingGou 灵构" src="./assets/bento-linggou-light.svg" width="99.2%" />
     </picture>
   </a>
 </p>
